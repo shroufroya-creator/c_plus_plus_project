@@ -1,0 +1,29 @@
+/* Write an efficient C++ program to print a well-formatted Employee
+Identification Card that includes the following details: Use escape sequences for
+formatting.
+1. Employee Name
+2. Employee ID Number
+3. Contact Email
+4. Contact Phone Number
+5. Date of Joining
+6. Years of Service (calculated directly inside cout)
+*/
+
+#include <iostream>
+using namespace std;
+int main()
+{
+        cout << "\t======================================\n ";
+        cout << "\t Employee ID card\n";
+        cout << "\t ==================================\n";
+        cout << " \t Employee Name : Roya shrouf  \n ";
+        cout << " \t Employee ID : 2026086 \n ";
+        cout << "\t Contant Email : shroufroya@gmail.com \n";
+        cout << " \t Contant Phone Number : 0799843209\n";
+        cout << "\t Date of joining : 2021\n";
+        //calculated directly inside cout 
+        cout << "\t years of service : ";
+        cout << 2026 - 2021 << "years \n ";
+        cout<<"\t========================================\n";
+      return 0;      
+}
